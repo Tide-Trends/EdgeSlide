@@ -1,0 +1,4 @@
+.build/
+EdgeSlide.app/
+.DS_Store
+*.o
